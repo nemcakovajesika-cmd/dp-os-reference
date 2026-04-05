@@ -1,0 +1,22 @@
+{
+  "Windows 10": {
+    "22H2": {
+      "supported_until": "2025-10-14",
+      "status": "unsupported"
+    }
+  },
+  "Windows 11": {
+    "23H2": {
+      "supported_until": "2025-11-11",
+      "status": "supported"
+    },
+    "24H2": {
+      "supported_until": "2026-10-13",
+      "status": "supported"
+    },
+    "25H2": {
+      "supported_until": "2027-10-12",
+      "status": "supported"
+    }
+  }
+}
